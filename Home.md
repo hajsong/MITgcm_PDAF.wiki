@@ -7,8 +7,9 @@ Here I write down the implementation of PDAF to _tutorial_global_oce_latlon_ in 
 * Fortran compiler: we tested the code with _ifort version 19.1.3.304_ 
 
 ## Create working space.
-We make a copy of the verification _tutorial_global_oce_latlon_ 
+* We make a copy of the verification _tutorial_global_oce_latlon_: 
 `cp -r ~/MITgcm/verification/tutorial_global_oce_latlon .`
+* 
 
 ## Build
 * Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
