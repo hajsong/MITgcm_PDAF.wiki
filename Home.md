@@ -8,8 +8,9 @@ PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `
 * Fortran compiler: we tested the code with _ifort version 19.1.3.304_ 
 
 ## Modification to MITgcm.
-PDAF can be easily included in MITgcm simulation as the most of necessary files are provided in the PDAF package.
-In particular, you can refer to the **README** file in `PDAF/PDAF_V2.0/modelbindings/MITgcm` for the detailed explanation.
+Most of the changes you need to make, including the optimization file, are listed in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
+I assume that you can run the example case provided in the PDAF source code. 
+The following is the steps I make.
 * We make a copy of the verification _tutorial_global_oce_latlon_ in your working space: 
 ```
 cd [your_working_space] 
