@@ -1,3 +1,7 @@
 # How to run MITgcm-PDAF
+Here we write down the implementation of PDAF to _tutorial_global_oce_latlon_ in MITgcm.
 
-Here we write down the implementation of PDAF to _tutorial_global_oce_latlon_ in MITgcm 
+## Prerequisite:
+* [MITgcm](https://mitgcm.org): checkpoint68i 
+* [PDAF](https://pdaf.awi.de): version 2.0
+
