@@ -8,4 +8,5 @@ Here we write down the implementation of PDAF to _tutorial_global_oce_latlon_ in
 
 ## Build
 * Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
-
+* MITgcm
+  * Compiling the model binding example for serial MITgcm without domain decomposition
