@@ -1,5 +1,6 @@
 # How to run MITgcm-PDAF
-Here I write down the implementation of PDAF to _tutorial_global_oce_latlon_ in MITgcm.
+Here I write down how to use PDAF in _tutorial_global_oce_latlon_ in MITgcm.
+PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`, but under the simplified setting. My goal is to make PDAF working in more realistic setting.
 
 ## Prerequisite:
 * [MITgcm](https://mitgcm.org): checkpoint68i 
