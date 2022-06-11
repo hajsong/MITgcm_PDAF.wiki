@@ -10,7 +10,7 @@ PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `
 ## Modification to MITgcm.
 Most of the changes you need to make, including the optimization file, are listed in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
 I assume that you can run the example case provided in the PDAF source code. 
-The following is the steps I make.
+The following is the steps I make. Please note that some of the steps are replication of those in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
 * We make a copy of the verification _tutorial_global_oce_latlon_ in your working space: 
 ```
 cd [your_working_space] 
