@@ -62,3 +62,5 @@ WARNING: f90mkdepend: no source file found for module this
 
 
 Once you see `mitgcmuv` in your build directory, the model is successfully compiled.
+
+## Run the model
