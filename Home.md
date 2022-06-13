@@ -1,6 +1,9 @@
 # How to run MITgcm-PDAF
 Here I write down how to use PDAF in _tutorial_global_oce_latlon_ in MITgcm.
-PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`, but under the simplified setting. My goal is to make PDAF working in more realistic setting.
+PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`, but under the simplified setting. My goal is to make PDAF working in more realistic setting which includes
+* Read the initial condition from the ensemble
+* Write the pickup files for each ensemble members for the restart
+* Read observations files
 
 ## Prerequisite:
 * [MITgcm](https://mitgcm.org): checkpoint68i 
@@ -19,7 +22,8 @@ cd tutorial_global_oce_latlon
 ``` 
 2. `cp -r code code_pdaf`
 3. `cd code_pdaf`
-4. `cp [PDAF_V2.0_directory]/modelbindings/MITgcm/MITgcm-PDAF_binding_parallel/* .'
+4. `cp [PDAF_V2.0_directory]/modelbindings/MITgcm/MITgcm-PDAF_binding_parallel/* .`
+5. 
 ## Build
 * Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
 * MITgcm
