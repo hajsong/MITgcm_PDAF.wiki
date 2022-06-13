@@ -21,9 +21,9 @@ module load intel19/netcdf-4.6.1
 export NETCDF_ROOT="/usr/local/netcdf/461_intel19/"
 export MPI_INC_DIR="/usr/local/mpi/intel19/openmpi-3.1.6/include/"
 ```
-
-+ copy make.arch/linux_ifort.h to make.arch/linux_ifort_openmpi.h
-+ in make.arch/linux_ifort_openmpi.h:
+Then, 
+1. copy make.arch/linux_ifort.h to make.arch/linux_ifort_openmpi.h
+2. in make.arch/linux_ifort_openmpi.h:
  - line 16: FC = mpif90
  - add in line 40: MKLROOT = /usr/local/intel18/compilers_and_libraries_2018.3.222/linux/mkl
  - line 41: -openmp -> -qopenmp
