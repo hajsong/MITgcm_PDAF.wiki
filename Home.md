@@ -35,13 +35,19 @@ Then,
  - `cd [PDAF_dir]/PDAF_V2.0/src`
  - `make PDAF_ARCH=linux_ifort_openmpi`
 
-
 If successful, you can see `[PDAF_dir]/lib/libpdaf-d.a`.
 
 ## Modification to MITgcm.
-Most of the changes you need to make, including the optimization file, are listed in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
+1. optimization file: as listed in `[PDAF_dir]/modelbindings/MITgcm/README`, you need to edit your optimization file at least three parts.
+ - `DEFINES='-DWORDLENGTH=4'` -> `DEFINES='-DWORDLENGTH=4 -DUSE_PDAF'`
+ - add `INCLUDES="$INCLUDES -I/home/hajsong/PDAF/PDAF_V2.0/include"`
+ - add `LIBS="$LIBS -L/home/hajsong/PDAF/PDAF_V2.0/lib -lpdaf-d -mkl"`
+
+
+
+ 
 I assume that you can run the example case provided in the PDAF source code. 
-The following is the steps I make. Please note that some of the steps are replication of those in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
+
 1. We make a copy of the verification _tutorial_global_oce_latlon_ in your working space: 
 ```
 cd [your_working_space] 
@@ -52,6 +58,20 @@ cd tutorial_global_oce_latlon
 3. `cd code_pdaf`
 4. `cp [PDAF_V2.0_directory]/modelbindings/MITgcm/MITgcm-PDAF_binding_parallel/* .`
 5. 
+
+
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module this
+WARNING: f90mkdepend: no source file found for module this
+WARNING: f90mkdepend: no source file found for module this
+
+
+
 ## Build
 * Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
 * MITgcm
