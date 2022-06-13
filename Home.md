@@ -12,6 +12,7 @@ PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `
 
 ## Compiling PDAF
 The followings are based on the local computing environment. You should adjust them according to your computing environment.
+(Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps)).
 
 First, load the fortran compiler and related computing environment
 ```
@@ -23,18 +24,17 @@ export MPI_INC_DIR="/usr/local/mpi/intel19/openmpi-3.1.6/include/"
 ```
 Then, 
 1. copy make.arch/linux_ifort.h to make.arch/linux_ifort_openmpi.h
-2. in make.arch/linux_ifort_openmpi.h:
+2. in `make.arch/linux_ifort_openmpi.h`:
  - line 16: FC = mpif90
- - add in line 40: MKLROOT = /usr/local/intel18/compilers_and_libraries_2018.3.222/linux/mkl
  - line 41: -openmp -> -qopenmp
  - line 52: MPI_INC = -I/usr/local/mpi/intel19/openmpi-3.1.6/include
  - line 58 and 59:
     NC_LIB   = -L/usr/local/netcdf/4.6.1_intel19/lib -lnetcdf
     NC_INC   = -I/usr/local/netcdf/4.6.1_intel19/include
-
-* Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
-* MITgcm
-  * Compiling the model binding example for serial MITgcm without domain decomposition
+3. compile the source code:
+ - `cd [PDAF_dir]/PDAF_V2.0/src`
+ - `make PDAF_ARCH=linux_ifort_openmpi`
+If successful, you can see `[PDAF_dir]/PDAF_V2.0/lib/libpdaf-d.a`.
 
 ## Modification to MITgcm.
 Most of the changes you need to make, including the optimization file, are listed in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
