@@ -38,11 +38,26 @@ Then,
 If successful, you can see `[PDAF_dir]/lib/libpdaf-d.a`.
 
 ## Modification to MITgcm.
+You can use the current repository for the following steps.
 1. optimization file: as listed in `[PDAF_dir]/modelbindings/MITgcm/README`, you need to edit your optimization file at least three parts.
  - `DEFINES='-DWORDLENGTH=4'` -> `DEFINES='-DWORDLENGTH=4 -DUSE_PDAF'`
  - add `INCLUDES="$INCLUDES -I/home/hajsong/PDAF/PDAF_V2.0/include"`
  - add `LIBS="$LIBS -L/home/hajsong/PDAF/PDAF_V2.0/lib -lpdaf-d -mkl"`
-
+2. `mkdir build_pdaf` and `cd build_pdaf`
+3. `[MITgcm_dir]/tools/genmake2 -mods=../code_pdaf_v2 -of=[your_modified_optfile] -rootdir=[MITgcm_dir] -mpi`
+4. `make depend`
+  - You may ignore the following warning messages
+```
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module mpi
+WARNING: f90mkdepend: no source file found for module this
+WARNING: f90mkdepend: no source file found for module this
+WARNING: f90mkdepend: no source file found for module this
+```
 
 
  
