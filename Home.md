@@ -14,7 +14,7 @@ PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `
 The followings are based on the local computing environment. You should adjust them according to yours.
 (Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps)).
 
-First, load the fortran compiler and related computing environment
+First, load the fortran compiler and related computing environment.
 ```
 module load intel19/compiler-19
 module load intel19/openmpi-3.1.6
