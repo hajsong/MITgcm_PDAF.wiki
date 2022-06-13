@@ -11,7 +11,7 @@ PDAF is already tested in _tutorial_barotropic_gyre_ in MITgcm as explained in `
 * Fortran compiler: we tested the code with _ifort version 19.1.3.304_ 
 
 ## Compiling PDAF
-The followings are based on the local computing environment. You should adjust them according to your computing environment.
+The followings are based on the local computing environment. You should adjust them according to yours.
 (Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps)).
 
 First, load the fortran compiler and related computing environment
