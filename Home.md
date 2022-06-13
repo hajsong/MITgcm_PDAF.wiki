@@ -14,9 +14,12 @@ The following is the steps I make. Please note that some of the steps are replic
 1. We make a copy of the verification _tutorial_global_oce_latlon_ in your working space: 
 ```
 cd [your_working_space] 
-cp -r ~/MITgcm/verification/tutorial_global_oce_latlon .
+cp -r [MITgcm_directory]/verification/tutorial_global_oce_latlon .
+cd tutorial_global_oce_latlon
 ``` 
-
+2. `cp -r code code_pdaf`
+3. `cd code_pdaf`
+4. `cp [PDAF_V2.0_directory]/modelbindings/MITgcm/MITgcm-PDAF_binding_parallel/* .'
 ## Build
 * Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
 * MITgcm
