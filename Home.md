@@ -37,7 +37,7 @@ Then,
 
 If successful, you can see `[PDAF_dir]/lib/libpdaf-d.a`.
 
-## Modification to MITgcm.
+## Compiling MITgcm with PDAF.
 You can use the current repository for the following steps.
 1. optimization file: as listed in `[PDAF_dir]/modelbindings/MITgcm/README`, you need to edit your optimization file at least three parts.
  - `DEFINES='-DWORDLENGTH=4'` -> `DEFINES='-DWORDLENGTH=4 -DUSE_PDAF'`
@@ -61,34 +61,4 @@ WARNING: f90mkdepend: no source file found for module this
 5. `make`
 
 
- 
-I assume that you can run the example case provided in the PDAF source code. 
-
-1. We make a copy of the verification _tutorial_global_oce_latlon_ in your working space: 
-```
-cd [your_working_space] 
-cp -r [MITgcm_directory]/verification/tutorial_global_oce_latlon .
-cd tutorial_global_oce_latlon
-``` 
-2. `cp -r code code_pdaf`
-3. `cd code_pdaf`
-4. `cp [PDAF_V2.0_directory]/modelbindings/MITgcm/MITgcm-PDAF_binding_parallel/* .`
-5. 
-
-
-WARNING: f90mkdepend: no source file found for module mpi
-WARNING: f90mkdepend: no source file found for module mpi
-WARNING: f90mkdepend: no source file found for module mpi
-WARNING: f90mkdepend: no source file found for module mpi
-WARNING: f90mkdepend: no source file found for module mpi
-WARNING: f90mkdepend: no source file found for module mpi
-WARNING: f90mkdepend: no source file found for module this
-WARNING: f90mkdepend: no source file found for module this
-WARNING: f90mkdepend: no source file found for module this
-
-
-
-## Build
-* Please refer to [PDAF webpage for compiling PDAF](https://pdaf.awi.de/trac/wiki/FirstSteps).
-* MITgcm
-  * Compiling the model binding example for serial MITgcm without domain decomposition
+Once you see `mitgcmuv` in your build directory, the model is successfully compiled.
