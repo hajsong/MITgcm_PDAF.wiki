@@ -34,7 +34,7 @@ Then,
 3. compile the source code:
  - `cd [PDAF_dir]/PDAF_V2.0/src`
  - `make PDAF_ARCH=linux_ifort_openmpi`
-If successful, you can see `[PDAF_dir]/PDAF_V2.0/lib/libpdaf-d.a`.
+If successful, you can see `[PDAF_dir]/lib/libpdaf-d.a`.
 
 ## Modification to MITgcm.
 Most of the changes you need to make, including the optimization file, are listed in `PDAF/PDAF_V2.0/modelbindings/MITgcm/README`.
