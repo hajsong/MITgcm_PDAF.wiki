@@ -46,7 +46,7 @@ You can use the current repository for the following steps.
 2. `mkdir build_pdaf` and `cd build_pdaf`
 3. `[MITgcm_dir]/tools/genmake2 -mods=../code_pdaf_v2 -of=[your_modified_optfile] -rootdir=[MITgcm_dir] -mpi`
 4. `make depend`
-  - You may ignore the following warning messages
+  *_You may ignore the following warning messages_
 ```
 WARNING: f90mkdepend: no source file found for module mpi
 WARNING: f90mkdepend: no source file found for module mpi
@@ -58,6 +58,7 @@ WARNING: f90mkdepend: no source file found for module this
 WARNING: f90mkdepend: no source file found for module this
 WARNING: f90mkdepend: no source file found for module this
 ```
+5. `make`
 
 
  
