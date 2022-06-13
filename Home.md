@@ -34,6 +34,8 @@ Then,
 3. compile the source code:
  - `cd [PDAF_dir]/PDAF_V2.0/src`
  - `make PDAF_ARCH=linux_ifort_openmpi`
+
+
 If successful, you can see `[PDAF_dir]/lib/libpdaf-d.a`.
 
 ## Modification to MITgcm.
